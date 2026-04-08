@@ -1,24 +1,27 @@
-
-# molecular-docking-ache
-Molecular docking of acetylcholinesterase (AChE) using AutoDock with RMSD analysis
 # Molecular Docking of Acetylcholinesterase (AChE)
 
-##  Objective
-
-To perform molecular docking of acetylcholinesterase (AChE) with a ligand using AutoDock and evaluate binding affinity and structural stability using RMSD analysis.
+This project focuses on performing molecular docking of a ligand with Acetylcholinesterase (AChE) using AutoDock to evaluate binding affinity and structural stability. The docking results were further analyzed using RMSD and visualized in PyMOL.
 
 ---
 
-##  Tools Used
+##  Objective
 
-* AutoDock 4* AutoGrid
-* PyMOL
+To investigate the binding interaction between a ligand and Acetylcholinesterase (AChE) through molecular docking and evaluate the stability of the complex using RMSD analysis.
+
+---
+
+##  Tools & Software
+
+- AutoDock 4
+- AutoGrid
+- PyMOL
+- GROMACS (for further MD preparation)
 
 ---
 
 ##  Methodology
 
-1. Protein preparation (removal of water molecules and addition of hydrogens)
+1. Protein preparation (removal of water molecules, addition of hydrogens)
 2. Ligand preparation and conversion to PDBQT format
 3. Grid box generation using AutoGrid
 4. Molecular docking using AutoDock
@@ -29,28 +32,39 @@ To perform molecular docking of acetylcholinesterase (AChE) with a ligand using 
 
 ##  Results
 
-* Best binding energy: *(add your value if you know it)*
-* RMSD: **0.777 Å**
+- **Best Binding Energy:** -11.46 kcal/mol  
+- **RMSD:** 0.777 Å  
 
 ---
 
-## Files Description
+##  Files Description
 
-* `protein/` → contains prepared protein structures
-* `ligand/` → contains ligand files in different formats
-* `results/` → contains docking outputs, maps, and best pose
-
----
-
-## Conclusion
-
-The ligand demonstrates stable binding with acetylcholinesterase, supported by low RMSD value and favorable docking results. This indicates a potentially strong interaction relevant for drug design studies.
+- `Clean_AChE.pdb` → Prepared protein structure  
+- `ligand.pdbqt` → Ligand file  
+- `dock_conf*.pdbqt` → Docking conformations  
+- `dock.dlg` → Docking log file  
+- `best_pose.pdb` → Best docking pose  
+- `Reference_Ligand.pdb` → Reference structure  
 
 ---
 
-## Author
+##  Key Insights
 
-**Sara Nadeem**
-MSc Computational Biology | Bioinformatics
-Interested in Molecular Docking, Drug Design & Systems Biology
- (Added project README)
+- Strong binding affinity observed between ligand and AChE  
+- Low RMSD indicates stable binding conformation  
+- Docking results support potential inhibitory interaction  
+
+---
+
+## Future Work
+
+- Perform Molecular Dynamics (MD) simulation  
+- Binding free energy calculation (MM-PBSA)  
+- Comparative docking with multiple ligands  
+
+---
+
+##  Author
+
+Sara Nadeem  
+MSc Computational Biology | Bioinformatics  
